@@ -14,7 +14,7 @@ const LIMITS = [10, 15, 20, 30];
 export default function SearchBar({ onSearch, isLoading }: SearchBarProps) {
   const [source, setSource] = useState<MediaSource>("pinterest");
   const [query, setQuery] = useState("");
-  const [type, setType] = useState<SearchType>("both");
+  const [type, setType] = useState<SearchType>("videos");
   const [limit, setLimit] = useState(15);
 
   const handleSubmit = (e: React.FormEvent) => {
